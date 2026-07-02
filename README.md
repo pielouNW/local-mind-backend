@@ -1,1 +1,1 @@
-# local-mind-backend
+# Local Mind macOS app backend
